@@ -192,3 +192,35 @@ end)
 Button(Tab6, "懒得写", function() 
         loadstring(game:HttpGet("https://raw.githubusercontent.com/ke9460394-dot/ugik/refs/heads/main/%E6%AD%BB%E9%93%81%E8%BD%A8.lua"))()
 end)
+
+local Tab7 = Tab("忍者传奇")
+
+Button(Tab7, "最强汉化脚本", function() 
+        loadstring(game:HttpGet("https://github.com/CloudX-ScriptsWane/ScriptsDache/raw/main/hope%20earnestly%2FNinja%20Legend.lua", true))()
+end)
+
+Button(Tab7, "无限金币", function() 
+        loadstring(game:HttpGet("https://raw.github.com/VcPa/V/main/v"))()
+end)
+
+Button(Tab7, "寒脚本忍者传奇", function() 
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/21sd/HanHud/b296fe9037b3620b97a471c5e88f1d93d9a3987d/Han.lua"))()
+end)
+
+Button(Tab7, "自动跳圈", function() 
+        local Maker = "Ttm"loadstring(game:HttpGet("https://raw.githubusercontent.com/TtmScripter/-/main/AutoHoop(NinjaLegend)"))()
+end)
+
+local Tab8 = Tab("力量传奇")
+
+Button(Tab8, "超强脚本密钥(Benlovesul)", function() 
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/ben1x1x1x1x/V2/refs/heads/main/BeamedV2FreeLoader"))()
+end)
+
+Button(Tab8, "改力量", function() 
+        loadstring(game:HttpGet('https://raw.githubusercontent.com/jynzl/main/main/Musclas%20Legenos.lua'))()
+end)
+
+Button(Tab8, "自动举重", function() 
+        local part = Instance.new('Part', workspace)part.Size = Vector3.new(500, 20, 530.1)part.Position = Vector3.new(0, 1000, 133.15)part.CanCollide = truepart.Anchored = truegame.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = part.CFrame + Vector3.new(0, 15, 0)local a = truelocal rs = game:GetService("RunService").RenderSteppedif a == true thenwhile rs:wait() dofor i,v in pairs(game.Players.LocalPlayer.Backpack:GetChildren()) doif v.ClassName == "Tool" and v.Name == "Weight" thenv.Parent = game.Players.LocalPlayer.Characterendendgame:GetService("Players").LocalPlayer.muscleEvent:FireServer("rep")endend
+end)
